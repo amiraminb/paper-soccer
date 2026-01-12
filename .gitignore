@@ -1,0 +1,14 @@
+# Build outputs
+/target/
+/bin/
+/out/
+/dist/
+
+# Maven wrapper binary
+/.mvn/wrapper/maven-wrapper.jar
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
